@@ -21,7 +21,7 @@
 * **Target Audience**: Casual gamers
 
 ## Concept Overview
-Inspired by our in-class example of a physics game, Mission Demolition, Mission Construction has the player take on the role of the opposite side. In this game, a mysterious slingshot appears and launches blocks at you, a peaceful resident of the local castle. Your job is to construct a suitable wall that will not be destroyed by the slingshot, and _save the castle_. 
+Inspired by our in-class example of a physics game, Mission Demolition, Mission Construction has the player take on the role of the opposite side. In this game, a mysterious slingshot appears and launches blocks at you, a peaceful resident of the local castle. Your job is to construct a suitable wall that will not be destroyed by the slingshot, and _Save The Castle_. 
 
 ***
 
